@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Media Drop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <h1>Event Media Drop</h1>
+      <p>Upload, view, and manage event media using Azure cloud services.</p>
+    </header>
+
+    <section class="card">
+      <h2>Create Event</h2>
+      <label for="ownerId">Owner ID</label>
+      <input type="text" id="ownerId" placeholder="Enter owner ID" value="user1" />
+
+      <label for="eventName">Event Name</label>
+      <input type="text" id="eventName" placeholder="Enter event name" />
+
+      <button id="createEventBtn">Create Event</button>
+
+      <div class="result">
+        <p><strong>Created Event ID:</strong> <span id="eventIdDisplay">Not created yet</span></p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Upload Media</h2>
+      <label for="mediaFile">Choose File</label>
+      <input type="file" id="mediaFile" />
+
+      <button id="uploadBtn">Upload Media</button>
+    </section>
+
+    <section class="card">
+      <h2>Media List</h2>
+      <button id="loadMediaBtn">Load Media</button>
+      <ul id="mediaList"></ul>
+    </section>
+
+    <section class="card status-card">
+      <h2>Status</h2>
+      <p id="statusMessage">Ready.</p>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
